@@ -33,22 +33,77 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3&ppid=0179e
 #EXTINF:-1,BEİN SPORTS 1
 https://t24durdencdn16.xyz/b1/mono.m3u8
 
+#EXTM3U
+#EXTINF:-1,Alem FM
+http://turkmedya.radyotvonline.com/turkmedya/alemfm.stream/playlist.m3u8
+#EXTINF:-1,Baba Radyo
+http://37.247.98.7:80/;stream.mp3
+#EXTINF:-1,Best FM
+http://46.20.7.125/listen.pls
+#EXTINF:-1,İmbat FM
+http://38.96.148.39:8788/
+#EXTINF:-1,İstanbul FM
+http://45.32.154.169:9300/;
+#EXTINF:-1,Joy FM
+http://provisioning.streamtheworld.com/pls/JOY_FMAAC.pls
+#EXTINF:-1,Joy Türk
+http://provisioning.streamtheworld.com/pls/JOY_TURKAAC.pls
+#EXTINF:-1,Kordon FM
+http://38.96.148.39:8588
 #EXTINF:-1,Kral FM
 http://46.20.3.204:80/
-#EXTINF:-1,Radyo İlaç
-http://sr1.netmedya.org:1008/
-#EXTINF:-1,Alem FM
-http://www.bizidinle.com/player/radyoasx.asx
-#EXTINF:-1,Süper FM
-http://superfmaac.radyolarburada.com:9235/
-#EXTINF:-1,Joy Türk
-http://joyturk.radyolarburada.com:8900/
+#EXTINF:-1,Kral Pop Radyo
+http://46.20.3.201:80/
+#EXTINF:-1,Metro FM
+http://provisioning.streamtheworld.com/pls/METRO_FMAAC.pls
+#EXTINF:-1,Pal Nostalji
+http://shoutcast.radyogrup.com:1010/;
+#EXTINF:-1,Pal Station
+http://shoutcast.radyogrup.com:1020/;
+#EXTINF:-1,POP 90
+http://provisioning.streamtheworld.com/pls/POP90AAC.pls
+#EXTINF:-1,Power FM
+http://powerfm.listenpowerapp.com/powerfm/mpeg/icecast.audio
+#EXTINF:-1,Power Pop
+https://listen.powerapp.com.tr/powerpop/abr/playlist.m3u8
+#EXTINF:-1,Power Türk
+http://icast.powergroup.com.tr/PowerTurk/mpeg/128/home
+#EXTINF:-1,Radio Mydonose
+http://provisioning.streamtheworld.com/pls/SC010_SO1AAC.pls
+#EXTINF:-1,Radyo 45lik
+http://stream.radyo45lik.com:4545/stream
+#EXTINF:-1,Radyo Dejavu
+https://radyodejavu.80.yayin.com.tr
+#EXTINF:-1,Radyo Kordelya
+http://38.96.148.39:8488/
+#EXTINF:-1,Radyo Ege
+http://stream2.taksimbilisim.com:8010/;
+#EXTINF:-1,Radyo Fenomen
+http://fenomen.listenfenomen.com/fenomen/128/icecast.audio
+#EXTINF:-1,Radyo FG FM
+http://37.1.145.21:9001/;stream.mp3
+#EXTINF:-1,Radyo ODTÜ
+http://stream.radyoodtu.com.tr/rock;
+#EXTINF:-1,Radyo Pause
+http://radyopause.ozelip.com.tr:8040/
+#EXTINF:-1,Radyo Trafik
+http://46.20.3.201:80/
+#EXTINF:-1,Radyo Trio
+http://radyotrio.radyotvonline.net/radyotrio
+#EXTINF:-1,Radyo Turkuvaz
+https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8
+#EXTINF:-1,Retro Türk
+http://provisioning.streamtheworld.com/pls/RETROTURKAAC.pls
+#EXTINF:-1,Radyo Viva
+http://46.20.3.230/;
+#EXTINF:-1,Show Radyo
+https://moondigitaledge.radyotvonline.net/show/playlist.m3u8
 #EXTINF:-1,Slow Türk
-mms://yayin.radyoslowturk.com/slowturk
-#EXTINF:-1,NtvSpor
-http://sc-ntvspor.mncdn.net:80/
-#EXTINF:-1,Virgin Radio
-http://sc-virgin.mncdn.net:80/
+https://r3.rocketcdn.com/slowturk/abr/playlist.m3u8
+#EXTINF:-1,Süper FM
+http://provisioning.streamtheworld.com/pls/SUPER_FMAAC.pls
+#EXTINF:-1,TRT FM
+https://trt.radyotvonline.net/trtfm
 
 
 
