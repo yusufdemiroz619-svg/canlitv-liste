@@ -33,7 +33,23 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3&ppid=0179e
 #EXTINF:-1,BEİN SPORTS 1
 https://t24durdencdn16.xyz/b1/mono.m3u8
 
-EXTINF:Kral Fm 
+#EXTINF:-1,Kral FM
+http://sc-kral.mncdn.net:80/
+#EXTINF:-1,Radyo İlaç
+http://sr1.netmedya.org:1008/
+#EXTINF:-1,Alem FM
+http://www.bizidinle.com/player/radyoasx.asx
+#EXTINF:-1,Süper FM
+http://superfmaac.radyolarburada.com:9235/
+#EXTINF:-1,Joy Türk
+http://joyturk.radyolarburada.com:8900/
+#EXTINF:-1,Slow Türk
+mms://yayin.radyoslowturk.com/slowturk
+#EXTINF:-1,NtvSpor
+http://sc-ntvspor.mncdn.net:80/
+#EXTINF:-1,Virgin Radio
+http://sc-virgin.mncdn.net:80/
+
 
 
 
