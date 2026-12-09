@@ -1,13 +1,31 @@
 #EXTM3U
 #EXTINF:-1,TRT 1
 https://tv-trt1-dai.medya.trt.com.tr/master_2.m3u8
-#EXTINF:-1,Show TV
+#EXTINF:-1,TRT Spor
+https://tv-trtspor1.live.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Spor 2
+https://tv-trtspor2.live.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Belgesel
+https://tv-trtbelgesel.live.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Çocuk
+https://tv-trtcocuk.live.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT World
+https://tv-trtworld.live.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Diyanet
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
+#EXTINF:-1,teve2
+https://demiroren-live.daioncdn.net/teve2/teve2.m3u8
+#EXTINF:-1,Show TV (Link Eklenecek)
 BURAYA_SHOW_TV_LINKI
-#EXTINF:-1,ATV
+#EXTINF:-1,ATV (Link Eklenecek)
 BURAYA_ATV_LINKI
-#EXTINF:-1,Kanal D
+#EXTINF:-1,Kanal D (Link Eklenecek)
 BURAYA_KANAL_D_LINKI
-#EXTINF:-1,NOW TV
+#EXTINF:-1,NOW TV (Link Eklenecek)
 BURAYA_NOW_TV_LINKI
-#EXTINF:-1,A Spor
+#EXTINF:-1,A Spor (Link Eklenecek)
 BURAYA_A_SPOR_LINKI
