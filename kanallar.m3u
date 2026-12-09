@@ -20,7 +20,9 @@ https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-3
 #EXTINF:-1,ATV (Link Eklenecek)
 https://trkvz.daioncdn.net/atv/atv_1080p.m3u8?e=1796876246&st=eIA2anV004uHty7Ifs579w&sid=8zkzvksm0eyk&app=d1ce2d40-5256-4550-b02e-e73c185a314e&ce=3
 BURAYA_KANAL_D_LINKI
+
 #EXTINF:-1,NOW TV (Link Eklenecek)
-BURAYA_NOW_TV_LINKI
-#EXTINF:-1,A Spor (Link Eklenecek)
+https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1796889404&st=4AmGRpl-hrBVIQxRLjT_2w
+
+#EXTINF:-1,A Haber 
 https://trkvz.daioncdn.net/ahaber/ahaber_1080p.m3u8?e=1796876129&st=aXeT67RkxgqWTUC4rwH7lw&sid=8zkzpd4itnxj&app=9aedd495-cc54-4ad3-a01d-9573163f078a&ce=2
