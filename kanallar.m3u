@@ -105,16 +105,11 @@ http://provisioning.streamtheworld.com/pls/SUPER_FMAAC.pls
 #EXTINF:-1,TRT FM
 https://trt.radyotvonline.net/trtfm
 
-#EXTINF:-1,STAR TV HD
-http://iptvpro.premium-itv.com:8789/31031986/31031986/28640
-#EXTINF:-1,STAR TV SD
-http://51.159.21.231:2052/sourceturkiapro2/8684782188/1452
-#EXTINF:-1,TV8 FHD
-http://51.159.21.231:2052/sourceturkiapro2/8684782188/1422
-#EXTINF:-1,TV8 SD
-http://51.159.21.231:2052/sourceturkiapro2/8684782188/1422
-#EXTINF:-1,TV8 HD
-http://iptvpro.premium-itv.com:8789/31031986/31031986/28633
+#EXTINF:-1,TV 8
+https://tv8-live.daioncdn.net/tv8/tv8_1080p.m3u8
+#EXTINF:-1,TV 8.5
+https://tv8-live.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8
+
 
 
 
