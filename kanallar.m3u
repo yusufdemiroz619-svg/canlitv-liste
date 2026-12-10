@@ -122,6 +122,22 @@ https://streams.uzunmuhalefet.com/stream/0ed1c367-312d-4a42-9772-ef257a36b775.m3
 https://streams.uzunmuhalefet.com/stream/535f4f5a-3ffa-4919-bb56-5d31024c9237.m3u8
 
 
+#EXTINF:-1,Star TV 
+https://dogus-live.daioncdn.net/startv/startv_720p.m3u8
+#EXTINF:-1,Show TV
+https://ciner-live.daioncdn.net/showtv/showtv_1080p.m3u8
+#EXTINF:-1,Habertürk TV
+https://ciner-live.daioncdn.net/haberturktv/haberturktv_1080p.m3u8
+#EXTINF:-1,360
+https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8
+#EXTINF:-1,TV 4
+https://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8
+#EXTINF:-1,NTV
+https://streams.uzunmuhalefet.com/stream/ea5e2000-56b6-4fd9-8dcf-b0bbe50b9f7b.m3u8
+#EXTINF:-1,Halk TV
+https://streams.uzunmuhalefet.com/stream/b94c80b7-3a36-40ce-9e04-19bc2b3921f9.m3u8
+#EXTINF:-1,Sözcü TV
+https://streams.uzunmuhalefet.com/stream/f2764ced-d7e4-4d63-95b4-c47302cad618.m3u8
 
 
 
