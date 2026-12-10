@@ -139,6 +139,22 @@ https://streams.uzunmuhalefet.com/stream/b94c80b7-3a36-40ce-9e04-19bc2b3921f9.m3
 #EXTINF:-1,Sözcü TV
 https://streams.uzunmuhalefet.com/stream/f2764ced-d7e4-4d63-95b4-c47302cad618.m3u8
 
+#EXTINF:-1,CNN TÜRK
+http://116.202.210.50/CNNTURK_TR/index.m3u8
+#EXTINF:-1,CNN TÜRK (Yedek 1)
+https://b.fulltvizle.com/cnn/playlist.m3u8
+#EXTINF:-1,CNN TÜRK (Yedek 2)
+https://live.duhnet.tv/S2/HLS_LIVE/cnnturkmp/playlist.m3u8
+#EXTINF:-1,TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Belgesel
+https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,Vav TV
+https://trkvz-live.ercdn.net/vavtv/vavtv.m3u8
+#EXTINF:-1,TV 8.5 (Alternatif)
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
 
 
 
