@@ -106,10 +106,12 @@ http://provisioning.streamtheworld.com/pls/SUPER_FMAAC.pls
 #EXTINF:-1,TRT FM
 https://trt.radyotvonline.net/trtfm
 
-#EXTINF:-1,TV 8
-https://tv8-live.daioncdn.net/tv8/tv8_1080p.m3u8
-#EXTINF:-1,TV 8.5
-https://tv8-live.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8
+
+#EXTINF:-1,TV8
+https://streams.uzunmuhalefet.com/stream/7c94cb0c-63d1-46df-afac-a299e3910a5a.m3u8
+#EXTINF:-1,TV8 (Yedek)
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0a5f2949788&ce=3
+
 
 #EXTINF:-1,Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
